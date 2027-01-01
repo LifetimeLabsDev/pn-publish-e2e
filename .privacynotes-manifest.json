@@ -2,6 +2,13 @@
   "version": 1,
   "posts": [
     {
+      "slug": "harbor-atlas-reference",
+      "title": "Harbor Atlas Reference",
+      "publishedAt": "2027-01-01T10:11:11.752Z",
+      "updatedAt": "2027-01-01T10:11:11.752Z",
+      "excerpt": "Spring tides occur twice each lunar month when the Sun, Moon, and Earth align. This reference summarizes station markers along the outer harbor channel."
+    },
+    {
       "slug": "spring-tides-occur-twice-each-lunar-month-when-the-sun-moon-and-earth-align-this",
       "title": "Spring tides occur twice each lunar month when the Sun, Moon, and Earth align. This reference summarizes station markers along the outer harbor channel.",
       "publishedAt": "2027-01-01T10:08:49.839Z",
